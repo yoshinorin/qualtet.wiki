@@ -1,3 +1,9 @@
+## Types
+
+- [ ] Value object
+- [ ] Endpoint typesafe: https://github.com/softwaremill/tapir
+- [ ] Refined: https://github.com/fthomas/refined
+
 ## Auth
 
 - [ ] Add Password column
