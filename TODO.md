@@ -1,7 +1,15 @@
+## Auth
+
+- [ ] Add Password column
+- [ ] Key pair
+- [ ] Logging
+- [ ] Generate JWT
+- [ ] Validate JWT
+
 ## Protection
 
 - [ ] UA Filter
-- [ ] IPFilter
+- [ ] IP Filter
 - [ ] CORS: https://github.com/lomigmegard/akka-http-cors
 - [ ] DDOS: https://github.com/chatwork/akka-guard
 
@@ -16,6 +24,11 @@
 - [ ] Select
 - [ ] Update
 - [ ] Delete
+
+## Search
+
+- [ ] Create Table
+- [ ] Select
 
 ## Infrastracture
 
