@@ -17,6 +17,10 @@
 - [ ] Update
 - [ ] Delete
 
+## Infrastracture
+
+- [ ] Publish Docker Image 
+
 ## Others
 
 - [ ] RSS
