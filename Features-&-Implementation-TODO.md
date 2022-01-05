@@ -26,6 +26,7 @@
     - [ ] Configurable
 - [x] ContentTypes Caching
     - [ ] Configurable
+- Maybe I need others...
 
 ## Contents
 
