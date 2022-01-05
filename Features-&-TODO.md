@@ -1,10 +1,10 @@
-### TypeSafe
+## TypeSafe
 
 - [x] Value object
 - [ ] Endpoint typesafe: https://github.com/softwaremill/tapir
 - [ ] Refined: https://github.com/fthomas/refined
 
-### Auth
+## Auth
 
 - [x] Add Password column
 - [x] Key pair
@@ -27,9 +27,19 @@
 - [x] ContentTypes Caching
     - [ ] Configurable
 
+## Contents
+
+- [x] Create
+- [x] Select
+  - [ ] Return id
+  - [ ] GET API migrate from `path` to `id`
+- [x] Update
+  - [ ] Check diff & clean up externalResources & Tags
+- [ ] Delete
+  - [ ] Delete with externalResources & Tags
+
 ## Tags
 
-- [x] Create Table
 - [x] Create
 - [x] Select
 - [x] Update
@@ -39,6 +49,7 @@
 
 - [ ] Create Table
 - [ ] Select
+  - [ ] By QueryParams
 
 ## Infrastracture
 
