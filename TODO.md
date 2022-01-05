@@ -1,16 +1,16 @@
-## Types
+### TypeSafe
 
-- [ ] Value object
+- [x] Value object
 - [ ] Endpoint typesafe: https://github.com/softwaremill/tapir
 - [ ] Refined: https://github.com/fthomas/refined
 
-## Auth
+### Auth
 
-- [ ] Add Password column
-- [ ] Key pair
+- [x] Add Password column
+- [x] Key pair
 - [ ] Logging
-- [ ] Generate JWT
-- [ ] Validate JWT
+- [x] Generate JWT
+- [x] Validate JWT
 
 ## Protection
 
@@ -21,14 +21,18 @@
 
 ## Caching
 
-- TODO
+- [ ] Cache Flash API
+- [x] Sitemap Caching
+    - [ ] Configurable
+- [x] ContentTypes Caching
+    - [ ] Configurable
 
 ## Tags
 
-- [ ] Create Table
-- [ ] Create
-- [ ] Select
-- [ ] Update
+- [x] Create Table
+- [x] Create
+- [x] Select
+- [x] Update
 - [ ] Delete
 
 ## Search
@@ -38,11 +42,11 @@
 
 ## Infrastracture
 
-- [ ] Publish Docker Image 
+- [ ] Publish Docker Image
 
 ## Others
 
 - [ ] RSS
-- [ ] Sitemap
+- [x] Sitemap
 - [ ] Robots.txt
   - implement with front end?
